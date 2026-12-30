@@ -1,0 +1,103 @@
+<resources>
+    <string name="app_name">BMI Calculator</string>
+    <string name="title_bmi">BMI Calculator</string>
+    <string name="subtitle_bmi">Track your body mass index &amp; health status</string>
+    <string name="label_gender">Gender</string>
+    <string name="gender_male">Male</string>
+    <string name="gender_female">Female</string>
+    <string name="label_height">Height</string>
+    <string name="unit_cm">cm</string>
+    <string name="label_weight">Weight</string>
+    <string name="unit_kg">kg</string>
+    <string name="btn_calculate">Calculate BMI</string>
+    <string name="btn_reset">Reset</string>
+    <string name="label_your_bmi">YOUR BMI SCORE</string>
+    <string name="label_healthy_range">Healthy Weight Range</string>
+    <string name="bmi_underweight">Underweight</string>
+    <string name="bmi_normal">Normal Weight</string>
+    <string name="bmi_overweight">Overweight</string>
+    <string name="bmi_obese">Obese</string>
+    <string name="advice_underweight">You are below the normal weight range. Consider a nutrient-rich diet and strength training to gain healthy weight.</string>
+    <string name="advice_normal">Great job! Your weight is within the healthy range. Maintain a balanced diet and regular physical activity.</string>
+    <string name="advice_overweight">You are slightly above the normal range. Regular cardio exercise and mindful nutrition can help you reach your goal.</string>
+    <string name="advice_obese">Your BMI indicates obesity. Consider consulting a healthcare professional for a personalized nutrition and exercise plan.</string>
+    <string name="error_invalid_height">Please enter a valid height (50–250 cm)</string>
+    <string name="error_invalid_weight">Please enter a valid weight (10–300 kg)</string>
+    <string name="scale_under">Under</string>
+    <string name="scale_normal">Normal</string>
+    <string name="scale_over">Over</string>
+    <string name="scale_obese">Obese</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="str_calculator_application">Calculator Application</string>
+    <string name="str_amount_tax_app">Amount Tax Application</string>
+    <string name="str_salary">SALARY:</string>
+    <string name="str_tax_simple">Tax Simple</string>
+    <string name="str_tax_full_topping">Tax Full</string>
+    <string name="str_salary_net">NET SALARY:</string>
+    <string name="str_tax_amount">Tax Amount:</string>
+    <string name="str_not_calculated">NOT CALCULATED</string>
+    <string name="str_tax_subtitle">Vietnam PIT 2026 (Law 109/2025/QH15)</string>
+    <string name="str_unit_million">M VND</string>
+    <string name="str_dependents">Dependents</string>
+    <string name="str_region">Minimum Wage Region (UI Cap)</string>
+    <string name="str_region_1">Region I</string>
+    <string name="str_region_2">Region II</string>
+    <string name="str_region_3">Region III</string>
+    <string name="str_region_4">Region IV</string>
+    <string name="str_apply_insurance">Deduct mandatory insurance (SI 8%, HI 1.5%, UI 1%)</string>
+    <string name="str_insurance_salary">Insurance Salary (Optional)</string>
+    <string name="str_insurance_salary_hint">Leave empty to use Gross salary (capped)</string>
+    <string name="str_charity">Charity Deduction</string>
+    <string name="str_breakdown_title">Deduction &amp; Tax Breakdown</string>
+    <string name="str_si_label">Social Insurance (8%)</string>
+    <string name="str_hi_label">Health Insurance (1.5%)</string>
+    <string name="str_ui_label">Unemployment Insurance (1%)</string>
+    <string name="str_total_insurance">Total Insurance</string>
+    <string name="str_personal_deduction">Personal Deduction</string>
+    <string name="str_dependent_deduction">Dependent Deduction</string>
+    <string name="str_charity_deduction">Charity Deduction</string>
+    <string name="str_taxable_income">Taxable Income</string>
+    <string name="str_mode_simple">Simple Mode • 5-bracket progressive only</string>
+    <string name="str_mode_full">Full Mode • 2026 Law (Insurance + Deductions)</string>
+    <string name="str_error_salary">Please enter a valid salary</string>
+    <string name="str_close">Close</string>
+    <string name="str_full_options_toggle">Insurance &amp; Deduction Options</string>
+    <string name="str_confirm_exit_title">Confirm Exit</string>
+    <string name="str_confirm_exit_message">Are you sure you want to exit the program?</string>
+    <string name="str_yes">Yes</string>
+    <string name="str_no">No</string>
+    <string name="str_simple_product_app">Simple Product Application</string>
+    <string name="str_submission_title">Assignment Submission</string>
+    <string name="str_student_name">Trần Thị Ngọc Ngân</string>
+    <string name="str_student_id">Student ID: K244111417</string>
+    <string name="str_student_program">Talent Program • E-Commerce</string>
+    <string name="str_assignment_list">Submitted Assignments</string>
+    <string name="str_assignment_calc_desc">Full 24-key + 6 memory functions • Pastel 3D UI</string>
+    <string name="str_assignment_tax_desc">Vietnam PIT 2026 • Simple &amp; Full Mode</string>
+    <string name="str_open_btn">Open</string>
+    <string name="str_exit_app">Exit Program</string>
+    <string name="str_calc_error">Error</string>
+    <string name="str_calc_div_zero">Cannot divide by zero</string>
+    <string name="str_calc_invalid_sqrt">Invalid input for square root</string>
+    <string name="str_calc_invalid_expr">Invalid expression</string>
+    <string name="str_calc_mem_cleared">Memory cleared</string>
+    <string name="str_calc_mem_empty">Memory is empty</string>
+    <string name="str_calc_mem_saved">Saved to Memory: %1$s</string>
+    <string name="str_calc_mem_value">Memory: %1$s</string>
+    <string name="str_tax_group_deductions">1. Family &amp; Charity Deductions (2026)</string>
+    <string name="str_tax_group_insurance">2. Mandatory Insurance (10.5% Capped)</string>
+
+    <string-array name="arr_product">
+        <item>Coca</item>
+        <item>Pepsi</item>
+        <item>7Up</item>
+        <item>Sprite</item>
+        <item>Fanta</item>
+        <item>Sting</item>
+        <item>Red Bull</item>
+        <item>Mirinda</item>
+        <item>Trà xanh C2</item>
+        <item>Revive</item>
+        <item>Aquafina</item>
+    </string-array>
+</resources>

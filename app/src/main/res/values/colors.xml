@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Primary Brand Palette (Modern Health Teal) -->
+    <color name="bmi_primary">#0F766E</color>
+    <color name="bmi_primary_dark">#115E59</color>
+    <color name="bmi_primary_light">#CCFBF1</color>
+    <color name="bmi_primary_subtle">#F0FDFA</color>
+
+    <!-- Neutrals -->
+    <color name="bmi_background">#F3F6F8</color>
+    <color name="bmi_surface">#FFFFFF</color>
+    <color name="bmi_stroke">#E2E8F0</color>
+    <color name="bmi_text_primary">#0F172A</color>
+    <color name="bmi_text_secondary">#64748B</color>
+
+    <!-- BMI Status Colors -->
+    <color name="bmi_underweight">#3B82F6</color>
+    <color name="bmi_underweight_bg">#DBEAFE</color>
+
+    <color name="bmi_normal">#10B981</color>
+    <color name="bmi_normal_bg">#D1FAE5</color>
+
+    <color name="bmi_overweight">#F59E0B</color>
+    <color name="bmi_overweight_bg">#FEF3C7</color>
+
+    <color name="bmi_obese">#EF4444</color>
+    <color name="bmi_obese_bg">#FEE2E2</color>
+
+
+    <color name="btn_text_color">#FFEB3B</color>
+    <color name="my_white">#FFFFFF</color>
+    <color name="my_pink">#B56576</color>
+
+    <!-- Rose Pink Palette for Amount Tax -->
+    <color name="tax_pink_primary">#C2185B</color>
+    <color name="tax_pink_dark">#880E4F</color>
+    <color name="tax_pink_light">#F8BBD0</color>
+    <color name="tax_pink_subtle">#FFF0F5</color>
+    <color name="tax_pink_bg">#FDF5F7</color>
+    <color name="tax_pink_stroke">#F3D1DC</color>
+
+    <!-- Minimal Calm Rose Palette (Upload Hub & Simplified Tax) -->
+    <color name="soft_bg">#FAF6F7</color>
+    <color name="soft_surface">#FFFFFF</color>
+    <color name="soft_pink_accent">#C96A82</color>
+    <color name="soft_pink_dark">#7A3548</color>
+    <color name="soft_pink_tint">#FCEEF2</color>
+    <color name="soft_pink_border">#F0D5DD</color>
+
+    <!-- Pastel Pink 3D Calculator Palette (Matches Kawaii Reference) -->
+    <color name="calc_body_bg">#F7DFE3</color>
+    <color name="calc_body_stroke">#EBC8CE</color>
+    <color name="calc_screen_bg">#E1E4E0</color>
+    <color name="calc_screen_stroke">#C9CCC7</color>
+    <color name="calc_screen_text">#3A3537</color>
+    <color name="calc_solar_bg">#A9846A</color>
+    <color name="calc_key_text">#4A353B</color>
+    <color name="calc_key_ripple">#40C96A82</color>
+    <color name="calc_key_tier1_top">#FDF4F6</color>
+    <color name="calc_key_tier1_shadow">#E5C2CA</color>
+    <color name="calc_key_tier2_top">#FCE7EB</color>
+    <color name="calc_key_tier2_shadow">#DFB4BE</color>
+    <color name="calc_key_tier3_top">#F9D6DD</color>
+    <color name="calc_key_tier3_shadow">#D8A5B1</color>
+    <color name="calc_key_tier4_top">#F6C2CC</color>
+    <color name="calc_key_tier4_shadow">#CE909F</color>
+    <color name="calc_key_accent_top">#F7929E</color>
+    <color name="calc_key_accent_shadow">#D66675</color>
+</resources>
